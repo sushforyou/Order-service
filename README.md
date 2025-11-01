@@ -1,4 +1,4 @@
-rder Service – README
+Order Service – README
 📌 Overview
 
 The Order Service is part of a microservice-based food ordering system.
