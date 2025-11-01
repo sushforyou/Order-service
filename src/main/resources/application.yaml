@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: ORDER-MICROSERVICES
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/orderdb
+      host: localhost
+      port: 27017
+      database: orderdb
+      repositories:
+        enabled: true
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+server:
+  port: 9094
+
